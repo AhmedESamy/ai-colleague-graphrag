@@ -1,0 +1,4 @@
+[
+  {"q": "How do I approve a purchase order?", "must": ["NewERP"], "must_not": ["press F7"]},
+  {"q": "Where do I raise an IT ticket?", "must": ["ServiceDesk"], "must_not": ["OldTicketing"]}
+]

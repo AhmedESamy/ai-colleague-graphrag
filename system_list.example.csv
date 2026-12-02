@@ -1,0 +1,5 @@
+system,status,retired_on,replaced_by
+LegacyERP,retired,2023-06-30,NewERP
+NewERP,active,,
+OldTicketing,retired,2022-01-15,ServiceDesk
+ServiceDesk,active,,
