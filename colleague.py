@@ -21,8 +21,8 @@ class State(TypedDict, total=False):
 
 async def classify(state: State) -> State:
     msg = await llm.ainvoke(
-        "Reply with one word. 'overview' if the question asks about trends, themes or "
-        "everything at once; otherwise 'specific'.\n\nQuestion: " + state["question"]
+        "Reply with one word. 'overview' if the question asks for themes, trends or a summary "
+        "across all documents; otherwise 'specific'.\n\nQuestion: " + state["question"]
     )
     word = msg.text.strip().lower().rstrip(".")
     return {"scope": "overview" if word == "overview" else "specific"}
